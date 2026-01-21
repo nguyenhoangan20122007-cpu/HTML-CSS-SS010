@@ -1,0 +1,32 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+.container{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-top:20px;
+    gap:10px;
+    background-color: #f4f4f4;
+    max-width:1000px;
+}
+
+.food{
+    text-align: center;
+    width:300px;
+}
+
+.food img{
+    border-radius: 15px;
+    object-fit: cover;
+    width:200px;
+    height:100px;
+}
+
+.food p{
+    font-weight: bold;
+    font-size: smaller;
+}
